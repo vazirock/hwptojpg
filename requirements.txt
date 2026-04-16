@@ -1,0 +1,4 @@
+hwpwings
+pdf2image
+Pillow
+requests
